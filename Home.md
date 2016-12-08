@@ -14,7 +14,7 @@ Put the dynmap.dll in your plugins folder
 Start server so server creates config file.
 goto http://www.easyphp.org/ and download WEBSERVER otherwise it will not be visible on computers other than host computer
 Install EasyPHP Webserver
-Download this and copy the contents of the web folder into www folder in EasyPHP webserver folder
+Download [this](https://github.com/Alec123445/DynmapSource/releases/tag/v0.4-Web) and copy the contents of the web folder into www folder in EasyPHP webserver folder
 Start EasyPHP webserver go down to the toolbar in the bottom right of windows and click up arrow and find the easyphp icon. Right click and click dashboard.
 Here you need to install php through the dashboard and find the url to your webserver for example http://192.168.1.101:888 < note the :888 is the port so you need to port forward this port. I would port forward UDP and TCP because i don’t know which it is. Also note that some ISPs’ block port 80 from being port forwarded unless you have a enterprise connection or something. Port 80 is the default for web browsing.
 Document root is the folder you need for step 5
