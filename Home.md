@@ -24,13 +24,13 @@ To change the syncInterval which is how often it updates. Goto the config in you
  
 This is a poor description but if your resourceful you should be able to pull it off.
 If not good luck.
-Once I get the player list working how I want to I plan on somehow adding a RCON window and maybe /spy functionality so dynmap can be more of a solid remote administration method than RCON by itself. Here is my current progress sheet/plans Here.
+Once I get the player list working how I want to I plan on somehow adding a RCON window and maybe /spy functionality so dynmap can be more of a solid remote administration method than RCON by itself. Here is my current progress sheet/plans [Here](https://trello.com/b/WPxWzPYK/dynmap-2).
 Also I believe that display in chat in the config for the plugin is set to true. I would set this to false if i were you.
 If you want to give suggestions comment on this plugin.
 BTW i plan on making this into an adminstration console so that people can easily remotely adminstrate.
 Another thing is you might want to turn login on so that random people cant use it to get an advantage in pvp scenarios.
  
-Love my work? Consider Donating
+Love my work? [Consider Donating](https://www.paypal.me/Alec123445/5)
 Based off the work by LinhyCZ, and AnthoDingo info can be found below.
 Developed by LinhyCZ, http://linhy.cz
 Modified by AnthoDingo 
