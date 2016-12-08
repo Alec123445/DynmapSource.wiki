@@ -14,7 +14,7 @@ Put the dynmap.dll in your plugins folder
 Start server so server creates config file.
 goto http://www.easyphp.org/ and download WEBSERVER otherwise it will not be visible on computers other than host computer
 Install EasyPHP Webserver
-Download [this](https://github.com/Alec123445/DynmapSource/releases/tag/v0.4-Web) and copy the contents of the web folder into www folder in EasyPHP webserver folder
+Download **[this](https://github.com/Alec123445/DynmapSource/releases/tag/v0.4-Web)** and copy the contents of the web folder into www folder in EasyPHP webserver folder
 Start EasyPHP webserver go down to the toolbar in the bottom right of windows and click up arrow and find the easyphp icon. Right click and click dashboard.
 Here you need to install php through the dashboard and find the url to your webserver for example http://192.168.1.101:888 < note the :888 is the port so you need to port forward this port. I would port forward UDP and TCP because i don’t know which it is. Also note that some ISPs’ block port 80 from being port forwarded unless you have a enterprise connection or something. Port 80 is the default for web browsing.
 Document root is the folder you need for step 5
@@ -24,13 +24,13 @@ To change the syncInterval which is how often it updates. Goto the config in you
  
 This is a poor description but if your resourceful you should be able to pull it off.
 If not good luck.
-Once I get the player list working how I want to I plan on somehow adding a RCON window and maybe /spy functionality so dynmap can be more of a solid remote administration method than RCON by itself. Here is my current progress sheet/plans [Here](https://trello.com/b/WPxWzPYK/dynmap-2).
+Once I get the player list working how I want to I plan on somehow adding a RCON window and maybe /spy functionality so dynmap can be more of a solid remote administration method than RCON by itself. Here is my current progress sheet/plans **[Here](https://trello.com/b/WPxWzPYK/dynmap-2)**.
 Also I believe that display in chat in the config for the plugin is set to true. I would set this to false if i were you.
 If you want to give suggestions comment on this plugin.
 BTW i plan on making this into an adminstration console so that people can easily remotely adminstrate.
 Another thing is you might want to turn login on so that random people cant use it to get an advantage in pvp scenarios.
  
-Love my work? [Consider Donating](https://www.paypal.me/Alec123445/5)
+Love my work? **[Consider Donating](https://www.paypal.me/Alec123445/5)**
 Based off the work by LinhyCZ, and AnthoDingo info can be found below.
 Developed by LinhyCZ, http://linhy.cz
 Modified by AnthoDingo 
