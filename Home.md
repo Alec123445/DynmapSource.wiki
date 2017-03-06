@@ -11,6 +11,7 @@ Plus EasyPHP webserver is only on Windows
 Im sure you could find something else that would do it on linux but your on your own if you do that.
  
 **Windows: **
+
 1. Put the dynmap.dll in your plugins folder Start server so server creates configuration file.
 1. Go to http://www.easyphp.org/ and download WEBSERVER otherwise it will not be visible on computers other than host computer
 1. Install EasyPHP Webserver
