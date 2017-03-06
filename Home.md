@@ -15,7 +15,7 @@ Im sure you could find something else that would do it on linux but your on your
 1. Put the dynmap.dll in your plugins folder Start server so server creates configuration file.
 1. Go to http://www.easyphp.org/ and download WEBSERVER otherwise it will not be visible on computers other than host computer
 1. Install EasyPHP Webserver
-1. Download this and copy the contents of the web folder into www folder in EasyPHP webserver folder
+1. Download [this](https://github.com/Alec123445/DynmapSource/releases/tag/v0.4-Web) and copy the contents of the web folder into www folder in EasyPHP webserver folder
 1. Start EasyPHP webserver go down to the toolbar in the bottom right of windows and click up arrow and find the easyphp icon.
 1. Right click and click dashboard
 1. Here you need to install php through the dashboard and find the url to your webserver for example http://192.168.1.101:888 < note the :888 is the port so you need to port forward this port.
